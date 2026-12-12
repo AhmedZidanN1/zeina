@@ -1,0 +1,11 @@
+/* scroll-driven motion layer — zeina character */
+#sprog{position:fixed;inset-inline:0;top:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+#sprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:right center;transition:width .08s linear}
+[data-motion] .rv{opacity:0;transform:translate3d(0,-32px,0);transition:opacity .9s cubic-bezier(.16,.84,.28,1),transform .9s cubic-bezier(.16,.84,.28,1);will-change:opacity,transform}
+[data-motion] .rv.in{opacity:1;transform:none}
+html[data-motion="13"] .card img{transition:transform .6s cubic-bezier(.16,.84,.28,1)}
+html[data-motion="13"] .card:hover img{transform:scale(1.05)} html[data-motion="13"] .sec:after{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);margin-top:14px}
+@media (prefers-reduced-motion: reduce){
+  [data-motion] .rv{opacity:1!important;transform:none!important;clip-path:none!important}
+  html[data-motion="13"] *{animation:none!important}
+}
