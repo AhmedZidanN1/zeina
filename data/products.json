@@ -265,6 +265,96 @@
    "mode": "hybrid",
    "slug": "wooden-rosary-beads",
    "alt": "سبحة خشبية — إكسسوارات من متجر zeina"
+  },
+  {
+   "name": "حزام بنقشة ليوبارد مغطى بالفرو",
+   "cat": "إكسسوارات",
+   "sub": "إكسسوارات",
+   "price_egp": 1380,
+   "price_usd": 25.43,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/leopard-plush-belt.webp",
+   "sizes": [],
+   "colors": [
+    "وردي",
+    "رمادي"
+   ],
+   "desc": "حزام بنقشة ليوبارد مغطى بالفرو من الخارج مع مشبك معدني فضي وحلقات تثبيت. متاح بالوردي والرمادي.",
+   "mode": "hybrid",
+   "slug": "leopard-plush-belt",
+   "alt": "حزام بنقشة ليوبارد مغطى بالفرو — إكسسوارات من متجر zeina"
+  },
+  {
+   "name": "وشاح سيكوين بشراشيب",
+   "cat": "إكسسوارات",
+   "sub": "إكسسوارات",
+   "price_egp": 2300,
+   "price_usd": 42.39,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/gold-sequin-tassel-scarf.webp",
+   "sizes": [],
+   "colors": [
+    "ذهبي"
+   ],
+   "desc": "وشاح من البوليستر مرصع بترتر ذهبي لامع مع شراشيب متدلية على الأطراف. خفيف، ينفع على الرقبة أو الكتف.",
+   "mode": "hybrid",
+   "slug": "gold-sequin-tassel-scarf",
+   "alt": "وشاح سيكوين بشراشيب — إكسسوارات من متجر zeina"
+  },
+  {
+   "name": "حزام خصر بجناحين وسلاسل",
+   "cat": "إكسسوارات",
+   "sub": "إكسسوارات",
+   "price_egp": 945,
+   "price_usd": 17.42,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/angel-wing-chain-belt.webp",
+   "sizes": [
+    "94 سم"
+   ],
+   "colors": [
+    "أسود",
+    "أبيض"
+   ],
+   "desc": "حزام خصر من الجلد الصناعي بتصميم جناحين على الجانبين وسلاسل معدنية متدلية. الطول 94 سم. متاح بالأسود والأبيض.",
+   "mode": "hybrid",
+   "slug": "angel-wing-chain-belt",
+   "alt": "حزام خصر بجناحين وسلاسل — إكسسوارات من متجر zeina"
+  },
+  {
+   "name": "طقم ١٢٠ مشبك شعر صغير",
+   "cat": "إكسسوارات",
+   "sub": "إكسسوارات",
+   "price_egp": 1090,
+   "price_usd": 20.09,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/mini-hair-claw-clips-120.webp",
+   "sizes": [],
+   "colors": [
+    "أسود",
+    "أحمر",
+    "شفاف"
+   ],
+   "desc": "طقم ١٢٠ مشبك شعر صغير من البلاستيك بأسنان ماسكة، مناسب لتثبيت الخصلات وتقسيم الشعر. بالألوان الأسود والأحمر والشفاف.",
+   "mode": "hybrid",
+   "slug": "mini-hair-claw-clips-120",
+   "alt": "طقم ١٢٠ مشبك شعر صغير — إكسسوارات من متجر zeina"
   }
  ],
  "hero": [
