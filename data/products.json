@@ -512,6 +512,25 @@
    "mode": "hybrid",
    "slug": "leather-card-holder",
    "alt": "حافظة كروت جلد — شنط وإكسسوارات من متجر zeina"
+  },
+  {
+   "name": "حافظة كروت معدنية",
+   "cat": "accessories",
+   "sub": "إكسسوارات",
+   "price_egp": 246,
+   "price_usd": 4.53,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/metal-card-holder.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "حافظة كروت معدنية رفيعة بحماية RFID",
+   "mode": "hybrid",
+   "slug": "metal-card-holder",
+   "alt": "حافظة كروت معدنية — إكسسوارات من متجر zeina"
   }
  ],
  "hero": [
