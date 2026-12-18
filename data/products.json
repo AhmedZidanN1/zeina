@@ -118,7 +118,7 @@
    "name": "شنطة يد بطبعة كرز",
    "cat": "acc",
    "sub": "شنط وإكسسوارات",
-   "price_egp": 400,
+   "price_egp": 2670,
    "price_usd": 3.69,
    "was_egp": 0,
    "discount": 0,
@@ -131,13 +131,18 @@
    "desc": "شنطة يد بطبعة كرز — ضمن شنط وإكسسوارات. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "red-shoulder-bag-gold",
-   "alt": "شنطة يد بطبعة كرز — شنط وإكسسوارات من متجر zeina"
+   "alt": "شنطة يد بطبعة كرز — شنط وإكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812827898057",
+   "supplier_cost_egp": 1780,
+   "supplier_price_usd": 32.92
   },
   {
    "name": "كلبسة شعر معدنية ذهبية",
    "cat": "acc",
    "sub": "شنط وإكسسوارات",
-   "price_egp": 720,
+   "price_egp": 530,
    "price_usd": 6.62,
    "was_egp": 0,
    "discount": 0,
@@ -151,13 +156,18 @@
    "mode": "hybrid",
    "slug": "metal-hair-claw-clip",
    "alt": "كلبسة شعر معدنية ذهبية — شنط وإكسسوارات من متجر zeina",
-   "contents": "كلبسة واحدة"
+   "contents": "كلبسة واحدة",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813573553952",
+   "supplier_cost_egp": 355,
+   "supplier_price_usd": 6.59
   },
   {
    "name": "طقم سكرانشيه ساتان",
    "cat": "acc",
    "sub": "شنط وإكسسوارات",
-   "price_egp": 580,
+   "price_egp": 435,
    "price_usd": 5.33,
    "was_egp": 0,
    "discount": 0,
@@ -170,13 +180,18 @@
    "desc": "طقم سكرانشيه ساتان — ضمن شنط وإكسسوارات. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "satin-scrunchies-set",
-   "alt": "طقم سكرانشيه ساتان — شنط وإكسسوارات من متجر zeina"
+   "alt": "طقم سكرانشيه ساتان — شنط وإكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806809482177",
+   "supplier_cost_egp": 285,
+   "supplier_price_usd": 5.29
   },
   {
    "name": "حزام جلد بمشبك",
    "cat": "bags",
    "sub": "شنط وإكسسوارات",
-   "price_egp": 464,
+   "price_egp": 430,
    "price_usd": 8.55,
    "was_egp": 0,
    "discount": 0,
@@ -189,13 +204,18 @@
    "desc": "حزام بمشبك معدني، ينفع مع البنطلونات والجونلة.",
    "mode": "hybrid",
    "slug": "leather-belt-buckle",
-   "alt": "حزام جلد بمشبك — شنط وإكسسوارات من متجر zeina"
+   "alt": "حزام جلد بمشبك — شنط وإكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005011654028198",
+   "supplier_cost_egp": 280,
+   "supplier_price_usd": 5.15
   },
   {
    "name": "حافظة كروت جلد",
    "cat": "bags",
    "sub": "شنط وإكسسوارات",
-   "price_egp": 250,
+   "price_egp": 310,
    "price_usd": 4.61,
    "was_egp": 0,
    "discount": 0,
@@ -208,13 +228,18 @@
    "desc": "حافظة كروت صغيرة جلد، بتشيل الكروت الأساسية.",
    "mode": "hybrid",
    "slug": "leather-card-holder",
-   "alt": "حافظة كروت جلد — شنط وإكسسوارات من متجر zeina"
+   "alt": "حافظة كروت جلد — شنط وإكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005007038466228",
+   "supplier_cost_egp": 160,
+   "supplier_price_usd": 2.99
   },
   {
    "name": "شنطة وسط كوردراي",
    "cat": "bags",
    "sub": "شنط",
-   "price_egp": 282,
+   "price_egp": 780,
    "price_usd": 5.2,
    "was_egp": 0,
    "discount": 0,
@@ -227,13 +252,18 @@
    "desc": "شنطة وسط من الكتان المضلع بسحاب أمامي وحزام قابل للتعديل",
    "mode": "hybrid",
    "slug": "corduroy-fanny-pack",
-   "alt": "شنطة وسط كوردراي — شنط من متجر zeina"
+   "alt": "شنطة وسط كوردراي — شنط من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256803855163567",
+   "supplier_cost_egp": 520,
+   "supplier_price_usd": 9.61
   },
   {
    "name": "سبحة خشبية",
    "cat": "acc",
    "sub": "إكسسوارات",
-   "price_egp": 310,
+   "price_egp": 295,
    "price_usd": 5.71,
    "was_egp": 0,
    "discount": 0,
@@ -246,13 +276,18 @@
    "desc": "سبحة من الخرز الخشبي الأسود بتصميم كلاسيكي وصليب معدني",
    "mode": "hybrid",
    "slug": "wooden-rosary-beads",
-   "alt": "سبحة خشبية — إكسسوارات من متجر zeina"
+   "alt": "سبحة خشبية — إكسسوارات من متجر zeina",
+   "brand": "QIGO",
+   "supplier": "AliExpress",
+   "supplier_item": "2255800862596123",
+   "supplier_cost_egp": 145,
+   "supplier_price_usd": 2.65
   },
   {
    "name": "حزام بنقشة ليوبارد مغطى بالفرو",
    "cat": "إكسسوارات",
    "sub": "إكسسوارات",
-   "price_egp": 1380,
+   "price_egp": 1020,
    "price_usd": 25.43,
    "was_egp": 0,
    "discount": 0,
@@ -268,13 +303,18 @@
    "desc": "حزام بنقشة ليوبارد مغطى بالفرو من الخارج مع مشبك معدني فضي وحلقات تثبيت. متاح بالوردي والرمادي.",
    "mode": "hybrid",
    "slug": "leopard-plush-belt",
-   "alt": "حزام بنقشة ليوبارد مغطى بالفرو — إكسسوارات من متجر zeina"
+   "alt": "حزام بنقشة ليوبارد مغطى بالفرو — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256810284149986",
+   "supplier_cost_egp": 680,
+   "supplier_price_usd": 12.58
   },
   {
    "name": "وشاح سيكوين بشراشيب",
    "cat": "إكسسوارات",
    "sub": "إكسسوارات",
-   "price_egp": 2300,
+   "price_egp": 1690,
    "price_usd": 42.39,
    "was_egp": 0,
    "discount": 0,
@@ -289,13 +329,18 @@
    "desc": "وشاح من البوليستر مرصع بترتر ذهبي لامع مع شراشيب متدلية على الأطراف. خفيف، ينفع على الرقبة أو الكتف.",
    "mode": "hybrid",
    "slug": "gold-sequin-tassel-scarf",
-   "alt": "وشاح سيكوين بشراشيب — إكسسوارات من متجر zeina"
+   "alt": "وشاح سيكوين بشراشيب — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812960774957",
+   "supplier_cost_egp": 1125,
+   "supplier_price_usd": 20.78
   },
   {
    "name": "حزام خصر بجناحين وسلاسل",
    "cat": "إكسسوارات",
    "sub": "إكسسوارات",
-   "price_egp": 945,
+   "price_egp": 705,
    "price_usd": 17.42,
    "was_egp": 0,
    "discount": 0,
@@ -313,13 +358,18 @@
    "desc": "حزام خصر من الجلد الصناعي بتصميم جناحين على الجانبين وسلاسل معدنية متدلية. الطول 94 سم. متاح بالأسود والأبيض.",
    "mode": "hybrid",
    "slug": "angel-wing-chain-belt",
-   "alt": "حزام خصر بجناحين وسلاسل — إكسسوارات من متجر zeina"
+   "alt": "حزام خصر بجناحين وسلاسل — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812411563980",
+   "supplier_cost_egp": 470,
+   "supplier_price_usd": 8.66
   },
   {
    "name": "طقم مشابك شعر صغيرة",
    "cat": "إكسسوارات",
    "sub": "إكسسوارات",
-   "price_egp": 1090,
+   "price_egp": 810,
    "price_usd": 20.09,
    "was_egp": 0,
    "discount": 0,
@@ -336,13 +386,18 @@
    "desc": "طقم مشابك شعر صغيرة من البلاستيك بأسنان ماسكة، مناسب لتثبيت الخصلات وتقسيم الشعر. بالألوان الأسود والأحمر والشفاف.",
    "mode": "hybrid",
    "slug": "mini-hair-claw-clips-120",
-   "alt": "طقم مشابك شعر صغيرة — إكسسوارات من متجر zeina"
+   "alt": "طقم مشابك شعر صغيرة — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812220433465",
+   "supplier_cost_egp": 540,
+   "supplier_price_usd": 10.01
   },
   {
    "name": "نظارة شمسية سوداء بإطار مربع",
    "cat": "bag",
    "sub": "إكسسوارات",
-   "price_egp": 464,
+   "price_egp": 250,
    "price_usd": 8.55,
    "was_egp": 0,
    "discount": 0,
@@ -355,13 +410,18 @@
    "desc": "نظارة شمسية سوداء بإطار مربع — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "square-black-sunglasses",
-   "alt": "نظارة شمسية سوداء بإطار مربع — إكسسوارات من متجر zeina"
+   "alt": "نظارة شمسية سوداء بإطار مربع — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807290249113",
+   "supplier_cost_egp": 100,
+   "supplier_price_usd": 1.87
   },
   {
    "name": "نظارة شمسية كات آي بإطار نحاسي",
    "cat": "x",
    "sub": "إكسسوارات",
-   "price_egp": 1394,
+   "price_egp": 525,
    "price_usd": 25.69,
    "was_egp": 0,
    "discount": 0,
@@ -374,13 +434,18 @@
    "desc": "نظارة شمسية كات آي بإطار نحاسي — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "cat-eye-rose-sunglasses",
-   "alt": "نظارة شمسية كات آي بإطار نحاسي — إكسسوارات من متجر zeina"
+   "alt": "نظارة شمسية كات آي بإطار نحاسي — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812309234096",
+   "supplier_cost_egp": 350,
+   "supplier_price_usd": 6.42
   },
   {
    "name": "نظارة شمسية بني متدرج",
    "cat": "x",
    "sub": "إكسسوارات",
-   "price_egp": 1394,
+   "price_egp": 540,
    "price_usd": 25.69,
    "was_egp": 0,
    "discount": 0,
@@ -393,13 +458,18 @@
    "desc": "نظارة شمسية بني متدرج — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "brown-gradient-sunglasses",
-   "alt": "نظارة شمسية بني متدرج — إكسسوارات من متجر zeina"
+   "alt": "نظارة شمسية بني متدرج — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813107032851",
+   "supplier_cost_egp": 360,
+   "supplier_price_usd": 6.63
   },
   {
    "name": "إسوارة خرز ذهبي بقلب",
    "cat": "x",
    "sub": "إكسسوارات",
-   "price_egp": 964,
+   "price_egp": 350,
    "price_usd": 17.77,
    "was_egp": 0,
    "discount": 0,
@@ -413,13 +483,18 @@
    "mode": "hybrid",
    "slug": "gold-bead-heart-bracelet",
    "alt": "إسوارة خرز ذهبي بقلب — إكسسوارات من متجر zeina",
-   "contents": "إسوارة واحدة"
+   "contents": "إسوارة واحدة",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256805863163783",
+   "supplier_cost_egp": 200,
+   "supplier_price_usd": 3.71
   },
   {
    "name": "حبل موبايل قابل للتعديل",
    "cat": "bags",
    "sub": "إكسسوارات",
-   "price_egp": 1458,
+   "price_egp": 550,
    "price_usd": 26.87,
    "was_egp": 0,
    "discount": 0,
@@ -433,13 +508,18 @@
    "mode": "hybrid",
    "slug": "phone-lanyard-rope-adjustable",
    "alt": "حبل موبايل قابل للتعديل — إكسسوارات من متجر zeina",
-   "contents": "حبل واحد"
+   "contents": "حبل واحد",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256808372496333",
+   "supplier_cost_egp": 365,
+   "supplier_price_usd": 6.72
   },
   {
    "name": "بندانة صوف معقولة سوداء",
    "cat": "bags",
    "sub": "إكسسوارات",
-   "price_egp": 656,
+   "price_egp": 310,
    "price_usd": 12.09,
    "was_egp": 0,
    "discount": 0,
@@ -452,16 +532,12 @@
    "desc": "بندانة صوف بتلفة متقاطعة، دافية للشتا وبتلف على أي مقاس راس. بنعرضها بصور المنتج نفسه، وبنسألك على اللون قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "knit-cross-headband-black",
-   "alt": "بندانة صوف معقولة سوداء — إكسسوارات من متجر zeina"
+   "alt": "بندانة صوف معقولة سوداء — إكسسوارات من متجر zeina",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813147620402",
+   "supplier_cost_egp": 160,
+   "supplier_price_usd": 2.98
   }
- ],
- "hero": [
-  "classic-pu-square-handbag",
-  "woven-bucket-bag",
-  "tanned-leather-tote-large"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
